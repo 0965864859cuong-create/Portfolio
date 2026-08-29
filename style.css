@@ -1,0 +1,473 @@
+/* =========================================
+   Custom Stylesheet for Portfolio
+   ========================================= */
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  /* Thay dải màu ở đây */
+  min-height: 100vh;
+  color: #333333;
+}
+
+.bio-text {
+  max-width: 480px;
+}
+
+/* =========================================
+   [NEW] Định nghĩa Hiệu ứng Lơ Lửng (Float/Wiggle)
+   Hiệu ứng này sẽ làm đối tượng di chuyển nhẹ
+   theo chiều dọc, chiều ngang và xoay một góc nhỏ.
+   ========================================= */
+@keyframes softFloat {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  25% {
+    /* Trượt nhẹ lên trên và sang phải, xoay âm */
+    transform: translate(5px, -10px) rotate(-0.5deg);
+  }
+
+  50% {
+    /* Về vị trí giữa nhưng vẫn hơi cao */
+    transform: translate(0, -12px) rotate(0deg);
+  }
+
+  75% {
+    /* Trượt nhẹ xuống dưới và sang trái, xoay dương */
+    transform: translate(-5px, -10px) rotate(0.5deg);
+  }
+
+  100% {
+    /* Về vị trí ban đầu */
+    transform: translate(0, 0) rotate(0deg);
+  }
+}
+
+
+/* =========================================
+   Avatar Container & Floating Badges
+   ========================================= */
+.avatar-wrapper {
+  position: relative;
+  width: 320px;
+  height: 320px;
+  margin: 0 auto;
+
+  /* =========================================
+     [NEW] Áp dụng Hiệu ứng vào Avatar Container
+     Sử dụng 'animation' để kích hoạt hiệu ứng 'softFloat'
+     - Duration: 10 giây (cho lơ lửng thật chậm)
+     - Timing function: ease-in-out (chuyển động mượt)
+     - Infinite: chạy vô tận
+     ========================================= */
+  animation: softFloat 10s ease-in-out infinite;
+}
+
+.avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.floating-icon {
+  position: absolute;
+  width: 42px;
+  height: 42px;
+  background: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-size: 1.1rem;
+  z-index: 2;
+  /* Đảm bảo icon luôn nằm trên ảnh */
+}
+
+/* Vị trí các icon vệ tinh xung quanh avatar */
+.icon-top-left {
+  top: 15px;
+  left: 15px;
+  color: #ff6b00;
+}
+
+.icon-top-right {
+  top: 25px;
+  right: 10px;
+  color: #222222;
+}
+
+.icon-bottom-left {
+  bottom: 35px;
+  left: 10px;
+  color: #f59e0b;
+}
+
+.icon-bottom-right {
+  bottom: 20px;
+  right: 20px;
+  color: #ef4444;
+}
+
+/* Nút bấm Tải CV */
+.btn-download-cv {
+  background-color: #000000;
+  color: #ffffff;
+  border-radius: 20px;
+  padding: 8px 20px;
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-download-cv:hover {
+  background-color: #222222;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Các Nút Mạng Xã Hội */
+.btn-social {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background-color: #ffffff;
+  color: #4b5563;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btn-social:hover {
+  background-color: #f9fafb;
+  color: #111827;
+  border-color: #d1d5db;
+  transform: translateY(-2px);
+}
+
+/* Nút cuộn xuống */
+.scroll-down-btn {
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.scroll-down-btn:hover {
+  color: #000000 !important;
+}
+
+/* Tùy chỉnh màu chữ mặc định cho menu */
+.navbar-nav .nav-link {
+  color: #333333;
+  padding: 8px 16px !important;
+  /* Tạo khoảng trống để bo tròn vừa đẹp */
+  border-radius: 20px;
+  /* Bo tròn dáng ô box */
+  transition: all 0.2s ease;
+}
+
+/* Kiểu dáng khi Active (Nền đen, chữ trắng) */
+.navbar-nav .nav-link.active {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Hiệu ứng hover (Tùy chọn) */
+.navbar-nav .nav-link:hover:not(.active) {
+  background-color: #f3f4f6;
+  color: #000000;
+}
+
+/* Thiết lập cuộn Snap cho toàn bộ HTML */
+html {
+  scroll-behavior: smooth;
+  scroll-snap-type: y mandatory;
+  /* Bắt buộc dừng đúng trang */
+}
+
+/* Cấu hình chiều cao cố định từng section bằng 1 màn hình */
+.page-section {
+  min-height: 100vh;
+  scroll-snap-align: start;
+  /* Hút mép trên của trang vào màn hình */
+  scroll-snap-stop: always;
+  /* Không cho phép lướt qua nhiều trang cùng lúc */
+  padding-top: 80px;
+  /* Tránh bị che bởi Navbar fixed */
+}
+
+/* CSS giữ style Active bo tròn màu đen */
+.navbar-nav .nav-link {
+  color: #333333;
+  padding: 8px 18px !important;
+  border-radius: 20px;
+  transition: all 0.2s ease;
+}
+
+.navbar-nav .nav-link.active {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Khung chứa hiệu ứng tự do */
+.abstract-tools-container {
+  position: relative;
+  height: 420px;
+  width: 100%;
+}
+
+/* Base style cho các bóng bubble */
+.tool-bubble {
+  position: absolute;
+  background: #ffffff;
+  border-radius: 50px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-weight: 600;
+  color: #222;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+}
+
+/* Các kích cỡ to nhỏ khác nhau */
+.bubble-sm {
+  padding: 10px 18px;
+  font-size: 0.85rem;
+}
+
+.bubble-sm img {
+  width: 22px;
+  height: 22px;
+}
+
+.bubble-md {
+  padding: 14px 24px;
+  font-size: 0.95rem;
+}
+
+.bubble-md img {
+  width: 30px;
+  height: 30px;
+}
+
+.bubble-lg {
+  padding: 18px 30px;
+  font-size: 1.05rem;
+}
+
+.bubble-lg img {
+  width: 38px;
+  height: 38px;
+}
+
+.bubble-xl {
+  padding: 22px 36px;
+  font-size: 1.15rem;
+}
+
+.bubble-xl img {
+  width: 44px;
+  height: 44px;
+}
+
+/* Vị trí lộn xộn bất quy tắc */
+.pos-1 {
+  top: 10%;
+  left: 8%;
+  transform: rotate(-6deg);
+}
+
+.pos-2 {
+  top: 5%;
+  right: 12%;
+  transform: rotate(8deg);
+}
+
+.pos-3 {
+  top: 45%;
+  left: 18%;
+  transform: rotate(5deg);
+}
+
+.pos-4 {
+  top: 38%;
+  right: 15%;
+  transform: rotate(-4deg);
+}
+
+.pos-5 {
+  bottom: 8%;
+  left: 38%;
+  transform: rotate(-8deg);
+}
+
+.pos-6 {
+  bottom: 15%;
+  right: 38%;
+  transform: rotate(6deg);
+}
+
+/* Animation Rung/Lơ lửng mạnh mẽ hơn */
+@keyframes intenseWiggle {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  25% {
+    transform: translate(-10px, -15px) rotate(-8deg);
+  }
+
+  50% {
+    transform: translate(8px, -22px) rotate(6deg);
+  }
+
+  75% {
+    transform: translate(12px, -8px) rotate(-4deg);
+  }
+
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+}
+
+/* Áp dụng thời gian và độ trễ ngẫu nhiên */
+.float-art-1 {
+  animation: intenseWiggle 4s ease-in-out infinite;
+}
+
+.float-art-2 {
+  animation: intenseWiggle 5.2s ease-in-out infinite 0.8s;
+}
+
+.float-art-3 {
+  animation: intenseWiggle 4.6s ease-in-out infinite 1.5s;
+}
+
+/* 1. Sửa lỗi Navbar không bấm được nút hamburger trên Mobile */
+.navbar {
+  z-index: 9999 !important;
+  /* Đưa menu lên trên cùng */
+  background-color: #ffffff !important;
+}
+
+/* Kiểu dáng menu khi xổ ra trên điện thoại */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    margin-top: 10px;
+  }
+}
+
+/* 2. Sửa lỗi ChatGPT & Gemini bị chồng lên nhau trên Mobile */
+@media (max-width: 768px) {
+  .abstract-tools-container {
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 20px 0;
+  }
+
+  /* Chuyển các thẻ lơ lửng về dạng flex tĩnh cân đối trên điện thoại */
+  .tool-bubble {
+    position: relative !important;
+    top: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+    margin: 4px;
+  }
+
+  /* Giữ animation rung nhẹ nhưng không bị lệch vị trí */
+  .float-art-1,
+  .float-art-2,
+  .float-art-3 {
+    animation: mobileFloat 3s ease-in-out infinite !important;
+  }
+}
+
+@keyframes mobileFloat {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+/* Đường kẻ dọc Timeline */
+.timeline-container {
+  position: relative;
+  padding-left: 24px;
+  border-left: 2px solid #e5e7eb;
+}
+
+/* Các node dự án trên đường kẻ */
+.timeline-item {
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -31px;
+  top: 20px;
+  width: 12px;
+  height: 12px;
+  background-color: #3b82f6;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+  box-shadow: 0 0 0 2px #3b82f6;
+}
+
+.social-btn {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: white !important;
+}
+
+.social-btn:hover {
+  transform: translateY(-3px) scale(1.08);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.bg-zalo {
+  background-color: #0068ff;
+  font-weight: bold;
+  font-size: 0.75rem;
+}
+
+.bg-facebook {
+  background-color: #1877f2;
+}
+
+.bg-instagram {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.bg-tiktok {
+  background-color: #000000;
+}

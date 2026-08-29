@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TDC - Portfolio</title>
+    <link rel="icon" type="image/png" href="Gemini_Generated_Image_nhfv5bnhfv5bnhfv.png">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbarMain" data-bs-offset="100">
+
+    <!-- Navigation Bar -->
+    <nav id="navbarMain" class="navbar navbar-expand-lg navbar-light bg-white py-4 fixed-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="#home">Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end " id="navbarNav">
+                <ul class="navbar-nav gap-3">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Về tôi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Công cụ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#project">Dự án</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Liên hệ</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Container cuộn trang -->
+    <div class="scroll-container">
+        <!-- Section 1: Hero Section (Trang chủ) -->
+        <section id="home" class="hero-section page-section d-flex align-items-center">
+            <div class="container ">
+                <div class="row align-items-center gy-5">
+                    <!-- Cột Nội Dung Bên Trái -->
+                    <div class="col-lg-6">
+                        <p class="text-secondary mb-2">Xin chào, tôi là</p>
+                        <h1 class="display-4 fw-bold text-dark mb-2">Trần Đình Cường</h1>
+                        <h3 class="h4 fw-bold text-dark mb-3">Editor</h3>
+
+                        <p class="text-muted lh-base mb-4 bio-text">
+                            Mới bước chân vào lĩnh vực editor với niềm đam mê mãnh liệt dành cho dựng phim và kể chuyện
+                            qua hình ảnh. Tuy kinh nghiệm thực chiến chưa nhiều nhưng luôn chủ động học hỏi, trau dồi kỹ
+                            năng mỗi ngày và sẵn sàng đón nhận thử thách để phát triển bản thân trong nghề.
+                        </p>
+                        <!-- Nút Tải CV -->
+                        <div class="mb-4">
+                            <a href="path/to/your-cv.pdf" download
+                                class="btn btn-download-cv d-inline-flex align-items-center gap-2" id="downloadCvBtn">
+                                <i class="bi bi-download"></i> Tải CV
+                            </a>
+                        </div>
+                        <div class="d-flex align-items-center gap-4">
+                            <a href="https://zalo.me/0904901309" target="_blank" rel="noopener noreferrer"
+                                class="social-btn bg-zalo shadow-sm" title="Zalo" >
+                                Zalo
+                            </a>
+                            <!-- Link Facebook -->
+                            <a href="https://www.facebook.com/tran.cuong.195301" target="_blank" rel="noopener noreferrer"
+                                class="social-btn bg-facebook shadow-sm" title="Facebook">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+
+                            <!-- Link Instagram -->
+                            <a href="https://www.instagram.com/suwts_279/" target="_blank" rel="noopener noreferrer"
+                                class="social-btn bg-instagram shadow-sm" title="Instagram">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+
+                            <!-- Link TikTok -->
+                            <a href="https://www.tiktok.com/@suwts_279" target="_blank" rel="noopener noreferrer"
+                                class="social-btn bg-tiktok shadow-sm" title="TikTok">
+                                <i class="bi bi-tiktok"></i>
+                            </a>
+                        </div>
+                        <div class="d-flex align-items-center gap-4">
+                            <a href="#about" class="text-muted fs-5 ms-5 scroll-down-btn">
+                                <i class="bi bi-arrow-down"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Cột Ảnh Đại Diện Bên Phải -->
+                    <div class="col-lg-6 text-center">
+                        <div class="avatar-wrapper">
+                            <img src="/1756567576678_575410159539005088_4256007305705059916_2abadfdb05e51df4662da5dad8db9406.jpg"
+                                alt="Trần Đình Cường" class="avatar-img" id="userAvatar">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Section 2: Về tôi -->
+        <section id="about" class="page-section d-flex align-items-center bg-white">
+            <div class="container py-5">
+
+                <!-- Tiêu đề & Mô tả -->
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold display-5 mb-3">Về tôi</h2>
+                    <p class="text-muted mx-auto" style="max-width: 600px;">
+                        Tôi tập trung xây dựng tư duy dựng phim hiện đại, tối ưu công đoạn hậu kỳ và truyền tải cảm xúc
+                        tốt nhất qua từng khung hình.
+                    </p>
+                </div>
+
+                <!-- 4 Card Dịch vụ/Kỹ năng Editor -->
+                <div class="row g-3 mb-5">
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm p-4 rounded-4 bg-light">
+                            <div class="icon-box mb-3 fs-3 text-white bg-dark rounded-3 d-inline-flex align-items-center justify-content-center"
+                                style="width: 48px; height: 48px;">
+                                <i class="bi bi-film"></i>
+                            </div>
+                            <h5 class="fw-bold fs-6">Video Editing</h5>
+                            <p class="text-muted small mb-0">Cắt dựng video chuẩn nhịp điệu (pacing) và truyền tải câu
+                                chuyện hấp dẫn.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm p-4 rounded-4 bg-light">
+                            <div class="icon-box mb-3 fs-3 text-white bg-dark rounded-3 d-inline-flex align-items-center justify-content-center"
+                                style="width: 48px; height: 48px;">
+                                <i class="bi bi-magic"></i>
+                            </div>
+                            <h5 class="fw-bold fs-6">Motion Graphics</h5>
+                            <p class="text-muted small mb-0">Tạo hiệu ứng chữ, intro/outro và chuyển cảnh sống động.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm p-4 rounded-4 bg-light">
+                            <div class="icon-box mb-3 fs-3 text-white bg-dark rounded-3 d-inline-flex align-items-center justify-content-center"
+                                style="width: 48px; height: 48px;">
+                                <i class="bi bi-music-note-beamed"></i>
+                            </div>
+                            <h5 class="fw-bold fs-6">Sound Design</h5>
+                            <p class="text-muted small mb-0">Lựa chọn âm nhạc và phối hiệu ứng âm thanh (SFX) chân thực.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- SECTION 3: CÔNG CỤ & CÔNG NGHỆ -->
+        <section id="experience"
+            class="page-section min-vh-100 d-flex align-items-center position-relative overflow-hidden"
+            style="background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%)">
+            <div class="container py-5">
+                <div class="text-center mb-5 position-relative" style="z-index: 2;">
+                    <h2 class="fw-bold display-5 mb-3">Công cụ & Công nghệ</h2>
+                    <p class="text-muted mx-auto" style="max-width: 600px;">
+                        Các phần mềm hậu kỳ chuyên nghiệp và công cụ AI hỗ trợ tối ưu quy trình làm việc.
+                    </p>
+                </div>
+
+                <!-- Sắp xếp tự do (Abstract Floating Art) -->
+                <div class="abstract-tools-container">
+                    <div class="tool-bubble bubble-lg pos-1 float-art-1">
+                        <img src="adobe-after-effects-cc-icon-4632.png" alt="After Effects">
+                        <span>After Effects</span>
+                    </div>
+
+                    <div class="tool-bubble bubble-sm pos-2 float-art-2">
+                        <img src="adobe-premiere-pro-icon-free-vector.webp" alt="Premiere Pro">
+                        <span>Premiere Pro</span>
+                    </div>
+
+                    <div class="tool-bubble bubble-md pos-3 float-art-3">
+                        <img src="capcut-logo-on-transparent-white-background-free-vector.webp" alt="CapCut">
+                        <span>CapCut</span>
+                    </div>
+
+                    <div class="tool-bubble bubble-xl pos-4 float-art-2">
+                        <img src="davinci-resolve-icon-free-png.webp" alt="DaVinci Resolve">
+                        <span>DaVinci</span>
+                    </div>
+
+                    <div class="tool-bubble bubble-sm pos-5 float-art-1">
+                        <img src="chatgpt-logo-chat-gpt-icon-on-white-background-free-vector.jpg" alt="ChatGPT">
+                        <span>ChatGPT</span>
+                    </div>
+
+                    <div class="tool-bubble bubble-md pos-6 float-art-3">
+                        <img src="OIP (1).webp" alt="Gemini">
+                        <span>Gemini</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- SECTION 4: KINHN NGHIỆM LÀM VIỆC & HỌC VẤN -->
+        <section id="project" class="page-section min-vh-100 d-flex align-items-center bg-light">
+            <div class="container py-3">
+                <!-- Tiêu đề lớn -->
+                <div class="text-center mb-2">
+                    <h2 class="fw-bold display-5 mb-2">Dự Án</h2>
+                </div>
+                <!-- Cột Bên Phải: Video Carousel Các Dự Án Edit -->
+                <div id="videoProjectCarousel" class="carousel slide shadow-lg rounded-4 overflow-hidden bg-black"
+                    data-bs-ride="false">
+                    <div class="carousel-inner">
+                        <!-- Video Slide 2 -->
+                        <div class="carousel-item active">
+                            <div class="ratio ratio-16x9">
+                                <video controls class="w-100">
+                                    <source src="Ngọn núi cao nhất cần vượt qua là chính mình - @KhoaiLangThang ｜ Kháng Thương SS2 EP11 [GxLAQ4ivt1w].mp4" type="video/mp4">
+                                </video>
+                            </div>
+                            <div class="p-3 bg-dark text-white">
+                                <h6 class="fw-bold mb-1">Talking Head Video</h6>
+                                <p class="text-white-50 extra-small mb-0">Biên tập video Talking head, chèn các B-roll minh hoạ.</p>
+                            </div>
+                        </div>
+                        <!-- Video Slide 1 -->
+                        <div class="carousel-item">
+                            <div class="ratio ratio-16x9">
+                                <video controls class="w-100">
+                                    <source src="Clove.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                            <div class="p-3 bg-dark text-white">
+                                <h6 class="fw-bold mb-1">Motion Graphics</h6>
+                                <p class="text-white-50 extra-small mb-0">Thực hiện bằng After Effects cắt dựng, tạo hiệu ứng chuyển cảnh.</p>
+                            </div>
+                        </div>
+                        <!-- Video Slide 3 -->
+                        <div class="carousel-item">
+                            <div class="ratio ratio-16x9">
+                                <video controls class="w-100">
+                                    <source src="Winter.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                            <div class="p-3 bg-dark text-white">
+                                <h6 class="fw-bold mb-1">Video TikTok</h6>
+                                <p class="text-white-50 extra-small mb-0">Video ngắn bắt trend, chèn phụ đề kèm nhạc và các hiệu ứng.</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Nút Điều Hướng Trái/Phải -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#videoProjectCarousel"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Trước</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#videoProjectCarousel"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Sau</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- SECTION: LIÊN HỆ -->
+        <section id="contact"
+            class="page-section min-vh-100 d-flex flex-column justify-content-between position-relative overflow-hidden py-4"
+            style="background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);">
+
+            <div class="container my-auto">
+                <!-- Tiêu đề trang -->
+                <div class="text-center mb-4">
+                    <h2 class="fw-bold display-5 mb-2">Liên Hệ Với Tôi</h2>
+                    <p class="text-muted">Gửi tin nhắn trực tiếp hoặc kết nối qua các nền tảng mạng xã hội</p>
+                </div>
+
+                <div class="row justify-content-center">
+                    <!-- Cột Form Gửi Email -->
+                    <div class="col-lg-7">
+                        <div class="card border-0 shadow-sm p-4 rounded-4 bg-white contact-card">
+                            <h4 class="fw-bold mb-3">Gửi Tin Nhắn</h4>
+
+                            <form action="https://formspree.io/f/xoeaoand" method="POST">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="name" class="form-label small fw-semibold text-secondary mb-1">Họ và
+                                            tên</label>
+                                        <input type="text" class="form-control bg-light fs-6" id="name" name="name"
+                                            placeholder="Nguyễn Văn A" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="email"
+                                            class="form-label small fw-semibold text-secondary mb-1">Email của
+                                            bạn</label>
+                                        <input type="email" class="form-control bg-light fs-6" id="email" name="email"
+                                            placeholder="example@gmail.com" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="subject"
+                                            class="form-label small fw-semibold text-secondary mb-1">Tiêu đề</label>
+                                        <input type="text" class="form-control bg-light fs-6" id="subject"
+                                            name="subject" placeholder="Hợp tác dự án Video Edit" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="message"
+                                            class="form-label small fw-semibold text-secondary mb-1">Nội dung tin
+                                            nhắn</label>
+                                        <textarea class="form-control bg-light fs-6" id="message" name="message"
+                                            rows="3" placeholder="Nhập nội dung bạn muốn trao đổi..."
+                                            required></textarea>
+                                    </div>
+                                    <div class="col-12 mt-3">
+                                        <button type="submit" class="btn btn-dark btn-lg w-100 fw-bold fs-6 rounded-3">
+                                            <i class="bi bi-send-fill me-2"></i>Gửi Email Ngay
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PHẦN FOOTER CÁC ICON MXH (NẰM DƯỚI CÙNG TRANG) -->
+            <footer class="container text-center pt-3 mt-3 border-top border-secondary border-opacity-25" background: linear-gradient(135deg, #667684 0%, #46545f 100%);>
+                <p class="text-muted small fw-semibold mb-2">Hoặc kết nối trực tiếp qua mạng xã hội:</p>
+                <div class="d-flex justify-content-center gap-3">
+
+                    <!-- Link Zalo -->
+                    <a href="https://zalo.me/0904901309" target="_blank" rel="noopener noreferrer"
+                        class="social-btn bg-zalo shadow-sm" title="Zalo">
+                        ZALO
+                    </a>
+
+                    <!-- Link Facebook -->
+                    <a href="https://www.facebook.com/tran.cuong.195301" target="_blank" rel="noopener noreferrer"
+                        class="social-btn bg-facebook shadow-sm" title="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <!-- Link Instagram -->
+                    <a href="https://www.instagram.com/suwts_279/" target="_blank" rel="noopener noreferrer"
+                        class="social-btn bg-instagram shadow-sm" title="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <!-- Link TikTok -->
+                    <a href="https://www.tiktok.com/@suwts_279" target="_blank" rel="noopener noreferrer"
+                        class="social-btn bg-tiktok shadow-sm" title="TikTok">
+                        <i class="bi bi-tiktok"></i>
+                    </a>
+
+                </div>
+            </footer>
+
+        </section>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+<!-- Custom JS -->
+<script src="script.js"></script>
+</body>
+
+</html>
